@@ -11,6 +11,8 @@ Every step is tested against an answer key, because the data is synthetic and th
 | Supplier matching | 33 vendor records → 15 real suppliers, 33/33 correct |
 | Spend cube | 1,510 lines, €35,964,388, equal to clean staging |
 | Contract monitoring | €68,810 paid above contract; 70/70 planted issues found, 0 false alarms |
+| Price outlook | 4 market indices forecast 6 months ahead; models must beat the naive forecast in a rolling backtest |
+| Price-claim defence | 6 supplier claims checked; €1.18m per year of unsupported increases pushed back; 6/6 verdicts match |
 
 ## Architecture
 
@@ -40,6 +42,8 @@ All SQL objects are views, rebuilt on every run in file-name order, so a run is 
 | 5 Core + mart | Material map, spend cube, contract prices, contract checks, anomalies | — |
 | 6 Reconcile + export | Staging and cube totals; `output/spend_cube.csv` | Rows or euros differ |
 | 7 Contract findings | Summary, answer-key check, `output/contract_findings.csv` | — |
+| 8 Price outlook | Forecast + rolling backtest for 4 indices → `core.index_forecast` | — |
+| 9 Price-claim defence | Contract right + market evidence per claim → `output/claim_check.csv` | — |
 
 ## Methods
 
@@ -57,12 +61,34 @@ All SQL objects are views, rebuilt on every run in file-name order, so a run is 
 | Duplicate invoice | Same supplier and amount within 7 days, same reference once letters are removed |
 | Price outlier | Robust score (median / MAD) > 3.5 and more than 50% off the usual price |
 
+**Price outlook (Module 4a).** Five simple models (naive, seasonal naive, 3-month average, 12-month drift, damped trend) are compared in a rolling-origin backtest: from January 2024, each month the models forecast the next 1–6 months using only the data known then. The model with the lowest error (MAPE) is used, and only if it beats the naive forecast. For propylene and freight, nothing beat naive, so the forecast is naive with an 80% range from past errors.
+
+| Index | Best model | Backtest error (MAPE, 1–6 months) | Naive error |
+|---|---|---|---|
+| Propylene CFR SEA | Naive | 3.0% | 3.0% |
+| Resin feedstock | Damped trend | 1.5% | 1.5% |
+| Butyl acetate CFR Asia | 3-month average | 1.9% | 2.0% |
+| Sea freight intra-Asia | Naive | 12.2% | 12.2% |
+
+**Price-claim defence (Module 4b).** Each claim is judged on the contract first, the market second: a fixed price still running → reject; an index formula → replay it with actual index values plus the forecast for missing months; an expiring contract with a market index → compare the market change since the price was set; no index → ask for a cost breakdown.
+
+| Claim | Supplier | Asked | Verdict | Unsupported €/year |
+|---|---|---|---|---|
+| CL-01 | Pacific Resin (R-40) | +7.0% | Reject: resin index below base, one-way formula gives no increase | 425,846 |
+| CL-02 | Selatan Polymers (PP) | +6.0% | Counter at formula: 5,585 MYR/t | 564,549 |
+| CL-03 | Orient Solvents (butyl acetate) | +6.5% | Reject: market −1.6% since the price was set | 129,626 |
+| CL-04 | Kinta Logistics (sea freight) | +12.0% | Reject: fixed price until 31 Mar 2027 | 21,315 |
+| CL-05 | Siam Additives (AO-1010) | +3.9% | Needs evidence: no index; already over-invoiced since Apr 2026 | 9,264 |
+| CL-06 | Bangkok Drum & Pack (drums) | +3.8% | Needs evidence: no steel index | 29,779 |
+
 ## Validation
 
 | Test | Result |
 |---|---|
 | Supplier groups vs `answer_key/supplier_mapping_key.csv` | 33/33 |
 | Contract and invoice findings vs `answer_key/contract_findings_key.csv` | 70/70 found (recall), 0 flags outside the key (precision) |
+| Claim verdicts vs `answer_key/claims_key.csv` | 6/6 |
+| Forecast models vs naive benchmark (rolling backtest, Jan 2024 – Nov 2026) | Best model per index never worse than naive |
 | Traps that must not be flagged | 11 small orders with a legitimate +5% surcharge, 3 lines inside the 0.5% tolerance: none flagged |
 
 One lesson from testing: the robust price score on its own flagged 25 lines, because fixed contract prices barely vary. Adding a 50% materiality rule kept both real outliers and removed all false alarms.
@@ -102,8 +128,8 @@ The first run stops at supplier review: fill the `decision` column in `review/su
 | 1 | Data foundation, data-quality rules | Done |
 | 2 | Spend baseline: supplier and material harmonisation, spend cube | Done |
 | 3 | Contract monitoring, maverick buying, invoice anomalies | Done |
-| 4 | Price-claim defence and price outlook (forecast with backtest) | Next |
-| 5 | Contract Q&A (RAG with pgvector) | Planned |
+| 4 | Price-claim defence and price outlook (forecast with backtest) | Done |
+| 5 | Contract Q&A (RAG with pgvector) | Next |
 | 6 | Supplier fragmentation → tender assistant → award optimiser | Planned |
 | 7 | Negotiation agent with buyer approval and token-cost control | Planned |
 

@@ -1,0 +1,7 @@
+claim_id,expected_verdict,why
+CL-01,Reject,"Index-linked contract valid until 2027-06-30; resin index Q4 2026 is below the base, so the formula allows no increase"
+CL-02,Counter at formula,"Contract expires 2026-12-31; propylene fell, so the existing formula gives a lower price than the offer"
+CL-03,Reject,"Fixed contract expires; butyl acetate market is lower than when the price was set"
+CL-04,Reject,"Fixed price valid until 2027-03-31; no surcharge clause, and freight index is down"
+CL-05,Needs evidence,"No market index for AO-1010; ask for a cost breakdown (supplier already invoiced 158 since April 2026, see Module 3)"
+CL-06,Needs evidence,"No steel index in our data; ask for a cost breakdown or a published steel index"

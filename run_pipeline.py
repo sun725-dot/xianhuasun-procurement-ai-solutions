@@ -1,4 +1,4 @@
-"""Kemora pipeline: load raw, staging + data quality, supplier matching, core model, spend cube, contract checks."""
+"""Kemora pipeline: load raw, staging + data quality, supplier matching, core model, spend cube, contract checks, price outlook, claim defence."""
 
 from pathlib import Path
 import pandas as pd
@@ -6,6 +6,8 @@ import pandas as pd
 from src.load_raw import main as load_raw, eng
 from src.match_suppliers import main as match_suppliers
 from src.check_contracts import main as check_contracts
+from src.price_outlook import main as price_outlook
+from src.check_claims import main as check_claims
 
 PROJECT = Path(__file__).resolve().parent
 SQL_DIR = PROJECT / "sql"
@@ -68,13 +70,15 @@ def export_cube():
 
 
 def main():
-    print("1/7 Drop views");                          reset_views()
-    print("2/7 Load raw files");                      load_raw()
-    print("3/7 Staging + data-quality rules");        run_sql_files("1_stg")
-    print("4/7 Supplier matching");                   match_suppliers()
-    print("5/7 Core model, cube, contract checks"); run_sql_files("2_core"); run_sql_files("3_mart")
-    print("6/7 Reconcile + export");                  reconcile(); export_cube()
-    print("7/7 Contract monitoring findings");        check_contracts()
+    print("1/9 Drop views");                          reset_views()
+    print("2/9 Load raw files");                      load_raw()
+    print("3/9 Staging + data-quality rules");        run_sql_files("1_stg")
+    print("4/9 Supplier matching");                   match_suppliers()
+    print("5/9 Core model, cube, contract checks"); run_sql_files("2_core"); run_sql_files("3_mart")
+    print("6/9 Reconcile + export");                  reconcile(); export_cube()
+    print("7/9 Contract monitoring findings");        check_contracts()
+    print("8/9 Price outlook: index forecast + backtest"); price_outlook()
+    print("9/9 Price-claim defence");                 check_claims()
     print("Pipeline finished.")
 
 

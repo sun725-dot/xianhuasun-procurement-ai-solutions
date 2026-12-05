@@ -1,0 +1,7 @@
+claim_id,received_date,supplier,vendor_no,contract_no,material,current_price,claimed_price,currency,price_per,effective_from,reason_given
+CL-01,2026-11-18,Pacific Resin Co. Ltd.,0000100118,C-103,Resin R-40,81190,86900,THB,t,2027-01-01,"Feedstock costs rose sharply in 2026; price adjustment per contract formula requested."
+CL-02,2026-11-20,Selatan Polymers Sdn Bhd,100101,C-101,PP homopolymer H200,5850,6200,MYR,t,2027-01-01,"Renewal offer for 2027 at a fixed price, due to higher propylene and energy costs."
+CL-03,2026-11-24,Orient Solvents Pte Ltd,100105,C-102,Butyl acetate,6900,7350,MYR,t,2027-01-01,"Butyl acetate market prices have increased; renewal at the new market level."
+CL-04,2026-11-26,Kinta Logistics Sdn Bhd,100133,C-106,Sea freight 40ft Port Klang/Pasir Gudang - Laem Chabang,4150,4650,MYR,container,2027-01-01,"Freight rates surged; peak-season surcharge of 12% applies from January."
+CL-05,2026-11-27,Siam Additives Co. Ltd.,0000100124,C-105,Antioxidant AO-1010,152,158,THB,kg,2027-01-01,"Energy and labour costs increased; renewal price 158 THB/kg."
+CL-06,2026-11-30,Bangkok Drum & Pack Co. Ltd.,0000100105,C-107,Steel drum 200 L,1050,1090,THB,pc,2027-01-01,"Steel coil prices increased; renewal price 1,090 THB per drum."

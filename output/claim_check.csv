@@ -1,0 +1,7 @@
+claim_id,supplier,contract_no,material_key,currency,current,claimed,claimed_pct,allowed,market_change,forecast_months_used,annual_qty,unsupported_eur_per_year,verdict,evidence
+CL-01,Pacific Resin,C-103,R40,THB,81190.0,86900.0,0.07032885823377266,81190.0,-0.015124555160142328,1,2816.0,425846,Reject,"Formula allows 81,190 (index -1.5% vs base)."
+CL-02,Selatan Polymers,C-101,PP-H200,MYR,5850.0,6200.0,0.05982905982905984,5585.0,-0.04756429420106556,1,4522.0,564549,Counter at formula,"Contract ends 31 Dec 2026; same formula would give 5,585 (index -4.8%)."
+CL-03,Orient Solvents,C-102,BUAC,MYR,6900.0,7350.0,0.0652173913043479,6900.0,-0.0157355679702047,1,1419.0,129626,Reject,Market index -1.6% since the price was set.
+CL-04,Kinta Logistics,C-106,SEAFRT,MYR,4150.0,4650.0,0.12048192771084332,4150.0,-0.0927218344965105,1,210.0,21315,Reject,Fixed price valid until 31 Mar 2027; no surcharge clause.
+CL-05,Siam Additives,C-105,AO1010,THB,152.0,158.0,0.03947368421052633,152.0,,0,58298.0,9264,Needs evidence,No market index for this material: ask for a cost breakdown before any change.
+CL-06,Bangkok Drum & Pack,C-107,DRUM,THB,1050.0,1090.0,0.03809523809523818,1050.0,,0,28110.0,29779,Needs evidence,No market index for this material: ask for a cost breakdown before any change.
