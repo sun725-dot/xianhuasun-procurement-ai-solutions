@@ -1,0 +1,7 @@
+pair,name_a,system_a,tax_a,name_b,system_b,tax_b,score,reason,decision
+"SAP_MY|Orient Solvents Pte Ltd <> SAP_TH|Orient Solvents (Thailand) Co., Ltd.",Orient Solvents Pte Ltd,SAP_MY,201012345K,"Orient Solvents (Thailand) Co., Ltd.",SAP_TH,0105553044556,100,"same clean name, different tax numbers: same group?",Y
+SAP_MY|Nordwerk Chemie GmbH <> SAP_TH|NORDWERK CHEMIE ASIA PTE LTD,Nordwerk Chemie GmbH,SAP_MY,DE811234567,NORDWERK CHEMIE ASIA PTE LTD,SAP_TH,200912345G,95,"similar names, different tax numbers: branch or subsidiary?",Y
+SAP_MY|ProFlex Packaging Sdn Bhd <> ERP_PEN|ProFlex Pkg,ProFlex Packaging Sdn Bhd,SAP_MY,C20-1888999-0,ProFlex Pkg,ERP_PEN,,86,medium similarity: same company?,Y
+"SAP_MY|Kinta Logistics Sdn Bhd <> SAP_TH|Thai Polymer Logistics Co., Ltd",Kinta Logistics Sdn Bhd,SAP_MY,C20-0555666-1,"Thai Polymer Logistics Co., Ltd",SAP_TH,0105560011223,71,"medium similarity, different tax numbers: probably different",N
+SAP_MY|Harbour Packaging Sdn Bhd <> SAP_MY|ProFlex Packaging Sdn Bhd,Harbour Packaging Sdn Bhd,SAP_MY,C20-0987654-3,ProFlex Packaging Sdn Bhd,SAP_MY,C20-1888999-0,71,"medium similarity, different tax numbers: probably different",N
+"SAP_TH|Pacific Resin Co., Ltd. <> ERP_PEN|Pacific Rim Trdg","Pacific Resin Co., Ltd.",SAP_TH,0105548076543,Pacific Rim Trdg,ERP_PEN,,69,medium similarity: same company?,N

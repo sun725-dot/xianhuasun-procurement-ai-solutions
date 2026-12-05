@@ -1,0 +1,19 @@
+l1_code,l1_name,l2_code,l2_name,l3_code,l3_name
+D,Direct,D-RM,Raw materials,D-RM-POL,Polymers - polypropylene
+D,Direct,D-RM,Raw materials,D-RM-RES,Resins
+D,Direct,D-RM,Raw materials,D-RM-SOL,Solvents
+D,Direct,D-RM,Raw materials,D-RM-ADD,Additives
+D,Direct,D-PK,Packaging,D-PK-BAG,Bulk bags (FIBC)
+D,Direct,D-PK,Packaging,D-PK-DRM,Drums and IBCs
+D,Direct,D-PK,Packaging,D-PK-PAL,Pallets
+D,Direct,D-PK,Packaging,D-PK-FLM,Films and wraps
+I,Indirect,I-LG,Logistics,I-LG-SEA,Sea freight
+I,Indirect,I-LG,Logistics,I-LG-RD,Road freight
+I,Indirect,I-LB,Laboratory,I-LB-CON,Lab consumables
+I,Indirect,I-LB,Laboratory,I-LB-REA,Lab reagents
+I,Indirect,I-MR,Maintenance (MRO),I-MR-SPR,Spare parts - pumps and seals
+I,Indirect,I-MR,Maintenance (MRO),I-MR-VLV,Valves
+I,Indirect,I-MR,Maintenance (MRO),I-MR-SRV,Maintenance services
+I,Indirect,I-MR,Maintenance (MRO),I-MR-GEN,General MRO supplies
+I,Indirect,I-SF,Safety,I-SF-PPE,Personal protective equipment
+I,Indirect,I-OT,Other,I-OT-UNC,Unclassified

@@ -1,0 +1,1 @@
+Module 1 (4 Dec): 14 sources, 1,540 invoice lines, €36.5m. Removed 25 duplicate rows (≈ €476k), quarantined 5, 6 credit notes kept. Reconciles 100%.

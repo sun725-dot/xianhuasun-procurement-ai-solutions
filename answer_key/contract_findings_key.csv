@@ -1,0 +1,71 @@
+ref,expected_flag,planted_issue
+4500011352,Index price not applied,Index drop not passed on (C-101: Q3 2026 formula price lower than invoiced)
+4500011356,Index price not applied,Index drop not passed on (C-101: Q3 2026 formula price lower than invoiced)
+4500011434,Index price not applied,Index drop not passed on (C-101: Q3 2026 formula price lower than invoiced)
+4500011437,Index price not applied,Index drop not passed on (C-101: Q3 2026 formula price lower than invoiced)
+4500011438,Index price not applied,Index drop not passed on (C-101: Q3 2026 formula price lower than invoiced)
+4500011442,Index price not applied,Index drop not passed on (C-101: Q3 2026 formula price lower than invoiced)
+4500011511,Index price not applied,Index drop not passed on (C-101: Q3 2026 formula price lower than invoiced)
+4500011515,Index price not applied,Index drop not passed on (C-101: Q3 2026 formula price lower than invoiced)
+4500010970,Paid above contract price,Paid above contract price (C-102)
+4500010972,Paid above contract price,Paid above contract price (C-102)
+4500010974,Paid above contract price,Paid above contract price (C-102)
+4500011045,Paid above contract price,Paid above contract price (C-102)
+4500011046,Paid above contract price,Paid above contract price (C-102)
+4500010659,Paid above contract price,Paid above contract price (C-109)
+4500010662,Paid above contract price,Paid above contract price (C-109)
+4500010741,Paid above contract price,Paid above contract price (C-109)
+4500010929,Expired contract price still paid,Expired contract price still paid (C-104 instead of C-111)
+4500010991,Expired contract price still paid,Expired contract price still paid (C-104 instead of C-111)
+4500011146,Expired contract price still paid,Expired contract price still paid (C-104 instead of C-111)
+4500011224,Expired contract price still paid,Expired contract price still paid (C-104 instead of C-111)
+4500011751,Off-contract buying,"Off-contract buying (butyl acetate from Chem-Mart, C-102 exists)"
+4500011753,Off-contract buying,"Off-contract buying (butyl acetate from Chem-Mart, C-102 exists)"
+4500011756,Off-contract buying,"Off-contract buying (butyl acetate from Chem-Mart, C-102 exists)"
+4500011759,Off-contract buying,"Off-contract buying (butyl acetate from Chem-Mart, C-102 exists)"
+4500010745,PO raised after invoice,Maverick: PO raised after the invoice
+4500010959,PO raised after invoice,Maverick: PO raised after the invoice
+4500011655,PO raised after invoice,Maverick: PO raised after the invoice
+4500010825,PO raised after invoice,Maverick: PO raised after the invoice
+5105601407,Invoice without PO,Maverick: direct invoice without PO
+5105601408,Invoice without PO,Maverick: direct invoice without PO
+5105601410,Invoice without PO,Maverick: direct invoice without PO
+5105601412,Invoice without PO,Maverick: direct invoice without PO
+5105601414,Invoice without PO,Maverick: direct invoice without PO
+5105601416,Invoice without PO,Maverick: direct invoice without PO
+5105601417,Possible duplicate invoice,Duplicate invoice with suffix
+4500011429,Price outlier,Price outlier (pump seal ~2x usual)
+5105700708,Paid above contract price,Paid above contract price (C-105)
+5105700711,Paid above contract price,Paid above contract price (C-105)
+5105700712,Paid above contract price,Paid above contract price (C-105)
+5105700760,Paid above contract price,Paid above contract price (C-105)
+PG-7698,Off-contract buying,"Off-contract buying (gloves from Penang Industrial, C-109 exists)"
+PG-7700,Off-contract buying,"Off-contract buying (gloves from Penang Industrial, C-109 exists)"
+PG-7703,Off-contract buying,"Off-contract buying (gloves from Penang Industrial, C-109 exists)"
+PG-7704,Off-contract buying,"Off-contract buying (gloves from Penang Industrial, C-109 exists)"
+PG-7418,Paid above contract price,Paid above contract price (C-108)
+PG-7423,Paid above contract price,Paid above contract price (C-108)
+PG-7427,Paid above contract price,Paid above contract price (C-108)
+PG-7381,Price outlier,Price outlier (valve 10x usual)
+4500010035,Off-contract buying,"Off-contract buying, systematic: FIBC from ProFlex (no contract) while C-104/C-111 with Harbour exist"
+4500010112,Off-contract buying,"Off-contract buying, systematic: FIBC from ProFlex (no contract) while C-104/C-111 with Harbour exist"
+4500010181,Off-contract buying,"Off-contract buying, systematic: FIBC from ProFlex (no contract) while C-104/C-111 with Harbour exist"
+4500010250,Off-contract buying,"Off-contract buying, systematic: FIBC from ProFlex (no contract) while C-104/C-111 with Harbour exist"
+4500010410,Off-contract buying,"Off-contract buying, systematic: FIBC from ProFlex (no contract) while C-104/C-111 with Harbour exist"
+4500010488,Off-contract buying,"Off-contract buying, systematic: FIBC from ProFlex (no contract) while C-104/C-111 with Harbour exist"
+4500010569,Off-contract buying,"Off-contract buying, systematic: FIBC from ProFlex (no contract) while C-104/C-111 with Harbour exist"
+4500010644,Off-contract buying,"Off-contract buying, systematic: FIBC from ProFlex (no contract) while C-104/C-111 with Harbour exist"
+4500010712,Off-contract buying,"Off-contract buying, systematic: FIBC from ProFlex (no contract) while C-104/C-111 with Harbour exist"
+4500010791,Off-contract buying,"Off-contract buying, systematic: FIBC from ProFlex (no contract) while C-104/C-111 with Harbour exist"
+4500010869,Off-contract buying,"Off-contract buying, systematic: FIBC from ProFlex (no contract) while C-104/C-111 with Harbour exist"
+4500010936,Off-contract buying,"Off-contract buying, systematic: FIBC from ProFlex (no contract) while C-104/C-111 with Harbour exist"
+4500011000,Off-contract buying,"Off-contract buying, systematic: FIBC from ProFlex (no contract) while C-104/C-111 with Harbour exist"
+4500011078,Off-contract buying,"Off-contract buying, systematic: FIBC from ProFlex (no contract) while C-104/C-111 with Harbour exist"
+4500011155,Off-contract buying,"Off-contract buying, systematic: FIBC from ProFlex (no contract) while C-104/C-111 with Harbour exist"
+4500011235,Off-contract buying,"Off-contract buying, systematic: FIBC from ProFlex (no contract) while C-104/C-111 with Harbour exist"
+4500011317,Off-contract buying,"Off-contract buying, systematic: FIBC from ProFlex (no contract) while C-104/C-111 with Harbour exist"
+4500011394,Off-contract buying,"Off-contract buying, systematic: FIBC from ProFlex (no contract) while C-104/C-111 with Harbour exist"
+4500011477,Off-contract buying,"Off-contract buying, systematic: FIBC from ProFlex (no contract) while C-104/C-111 with Harbour exist"
+4500011546,Off-contract buying,"Off-contract buying, systematic: FIBC from ProFlex (no contract) while C-104/C-111 with Harbour exist"
+4500011624,Off-contract buying,"Off-contract buying, systematic: FIBC from ProFlex (no contract) while C-104/C-111 with Harbour exist"
+4500010323,Off-contract buying,"Off-contract buying, systematic: FIBC from ProFlex (no contract) while C-104/C-111 with Harbour exist"

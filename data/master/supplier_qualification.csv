@@ -1,0 +1,29 @@
+material_key,material_name,supplier_name,qualification_status,supplier_segment
+PP-H200,PP homopolymer H200,Selatan Polymers,Qualified,strategic
+PP-H200,PP homopolymer H200,Nordwerk Chemie,Qualified,strategic
+PP-C300,PP copolymer C300,Selatan Polymers,Qualified,strategic
+R40,Resin R-40,Pacific Resin,Qualified,strategic
+R55,Resin R-55,Pacific Resin,Qualified,strategic
+BUAC,Butyl acetate,Orient Solvents,Qualified,core
+BUAC,Butyl acetate,Chem-Mart Trading,Not qualified,tail
+ETAC,Ethyl acetate,Orient Solvents,Qualified,core
+AO1010,Antioxidant AO-1010,Siam Additives,Qualified,core
+AO1010,Antioxidant AO-1010,Nordwerk Chemie,Qualified,core
+UV770,UV stabiliser UV-770,Nordwerk Chemie,Qualified,core
+FIBC,"FIBC bulk bag 1,000 kg",Harbour Packaging,Qualified,core
+FIBC,"FIBC bulk bag 1,000 kg",ProFlex Packaging,Qualified,core
+PALLET,Wooden pallet 1200x1000,Harbour Packaging,Qualified,core
+PALLET,Wooden pallet 1200x1000,ProFlex Packaging,Qualified,core
+PALLET,Wooden pallet 1200x1000,Pacific Rim Trading,Qualified,tail
+FILM,Stretch film,Harbour Packaging,Qualified,core
+DRUM,Steel drum 200 L,Bangkok Drum & Pack,Qualified,core
+IBC,"IBC 1,000 L",Bangkok Drum & Pack,Qualified,core
+SEAFRT,Sea freight 40ft Port Klang/Pasir Gudang - Laem Chabang,Kinta Logistics,Qualified,core
+TRUCK,Domestic trucking Thailand,Kinta Logistics,Qualified,core
+TRUCK,Domestic trucking Thailand,Thai Polymer Logistics,Qualified,core
+GLOVES,"Nitrile gloves, box of 100",LabServe Scientific,Qualified,tail
+GLOVES,"Nitrile gloves, box of 100",Penang Industrial Supplies,Not qualified,tail
+REAGENT,Lab reagent kit,LabServe Scientific,Qualified,tail
+SEAL,Pump mechanical seal,Eastern Valve & Pump,Qualified,tail
+VALVE,Ball valve DN50,Eastern Valve & Pump,Qualified,tail
+MRO-MISC,General MRO supplies,Penang Industrial Supplies,Qualified,tail

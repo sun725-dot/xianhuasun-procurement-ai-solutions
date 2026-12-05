@@ -1,0 +1,34 @@
+source_system,vendor_no,raw_name,supplier_id,supplier_name,note
+SAP_MY,100101,SELATAN POLYMERS SDN. BHD.,S01,Selatan Polymers,
+SAP_MY,100105,Orient Solvents Pte Ltd,S04,Orient Solvents,
+SAP_MY,100112,Nordwerk Chemie GmbH,S02,Nordwerk Chemie,
+SAP_MY,100120,Harbour Packaging Sdn Bhd,S06,Harbour Packaging,
+SAP_MY,100133,Kinta Logistics Sdn Bhd,S07,Kinta Logistics,
+SAP_MY,100141,Chem-Mart Trading Sdn Bhd,S08,Chem-Mart Trading,
+SAP_MY,100152,LabServe Scientific Sdn Bhd,S09,LabServe Scientific,
+SAP_MY,100160,Pacific Rim Trading,S13,Pacific Rim Trading,
+SAP_MY,100166,ProFlex Packaging Sdn Bhd,S14,ProFlex Packaging,
+SAP_MY,100174,Eastern Valve & Pump Sdn Bhd,S15,Eastern Valve & Pump,
+SAP_MY,100181,Penang Industrial Supplies,S12,Penang Industrial Supplies,
+SAP_MY,100187,Selatan Polymers (M) Sdn Bhd,S01,Selatan Polymers,duplicate record of 100101
+SAP_TH,0000100105,บริษัท บางกอก ดรัม แอนด์ แพ็ค จำกัด,S10,Bangkok Drum & Pack,number collides with SAP_MY 100105 (Orient Solvents)
+SAP_TH,0000100118,"Pacific Resin Co., Ltd.",S03,Pacific Resin,
+SAP_TH,0000100124,บริษัท สยาม แอดดิทีฟส์ จำกัด,S05,Siam Additives,
+SAP_TH,0000100131,NORDWERK CHEMIE ASIA PTE LTD,S02,Nordwerk Chemie,Singapore branch of Nordwerk Chemie GmbH
+SAP_TH,0000100139,"Thai Polymer Logistics Co., Ltd",S11,Thai Polymer Logistics,
+SAP_TH,0000100146,SELATAN POLYMERS SDN BHD,S01,Selatan Polymers,
+SAP_TH,0000100150,"Orient Solvents (Thailand) Co., Ltd.",S04,Orient Solvents,Thai subsidiary of Orient Solvents
+SAP_TH,0000100158,Siam Additives Co Ltd,S05,Siam Additives,duplicate (English) record of 0000100124
+ERP_PEN,,Selatan Polymer,S01,Selatan Polymers,
+ERP_PEN,,SELATAN POLY,S01,Selatan Polymers,
+ERP_PEN,,Selatan Polymers Sdn Bhd,S01,Selatan Polymers,
+ERP_PEN,,Nordwerk Chem. Asia,S02,Nordwerk Chemie,
+ERP_PEN,,ProFlex Pkg,S14,ProFlex Packaging,
+ERP_PEN,,PROFLEX PACKAGING,S14,ProFlex Packaging,
+ERP_PEN,,Pacific Rim Trdg,S13,Pacific Rim Trading,
+ERP_PEN,,LabServe,S09,LabServe Scientific,
+ERP_PEN,,Lab Serve Scientific,S09,LabServe Scientific,
+ERP_PEN,,Penang Industrial Supplies,S12,Penang Industrial Supplies,
+ERP_PEN,,Eastern Valve&Pump,S15,Eastern Valve & Pump,
+ERP_PEN,,Kinta Logistik,S07,Kinta Logistics,
+ERP_PEN,,KINTA LOGISTICS,S07,Kinta Logistics,

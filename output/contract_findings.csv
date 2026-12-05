@@ -1,0 +1,75 @@
+check_group,flag_type,source_system,plant,doc_no,po_ref,doc_date,supplier_id,material_key,contract_no,leakage_eur,outside_process_eur,amount_at_risk_eur,evidence
+Anomaly,Possible duplicate invoice,SAP_MY,MY01,5105601417,4500011087,2026-04-08,S008,SEAFRT,,,,5981.69,"Same amount and reference as 5105600913, 5 days earlier"
+Anomaly,Price outlier,ERP_PEN,MY02,PG-7381,,2026-01-25,S012,VALVE,,,,16437.38,"Unit price EUR 6084.86 vs usual 605.74 (905%, robust score 559.9)"
+Anomaly,Price outlier,SAP_MY,MY01,5105601196,4500011429,2026-08-02,S012,SEAL,,,,859.36,"Unit price EUR 811.77 vs usual 382.09 (112%, robust score 67.2)"
+Contract,Expired contract price still paid,SAP_MY,MY01,5105600757,4500010929,2026-02-14,S004,FIBC,C-111,1476.4,,,"Paid 47.53 vs contract 45.60 MYR per pcs (C-111), PO still points to C-104"
+Contract,Expired contract price still paid,SAP_MY,MY01,5105600823,4500010991,2026-03-16,S004,FIBC,C-111,1365.62,,,"Paid 47.53 vs contract 45.60 MYR per pcs (C-111), PO still points to C-104"
+Contract,Expired contract price still paid,SAP_MY,MY01,5105600953,4500011146,2026-05-02,S004,FIBC,C-111,1541.6,,,"Paid 47.53 vs contract 45.60 MYR per pcs (C-111), PO still points to C-104"
+Contract,Expired contract price still paid,SAP_MY,MY01,5105601025,4500011224,2026-05-21,S004,FIBC,C-111,1106.79,,,"Paid 47.53 vs contract 45.60 MYR per pcs (C-111), PO still points to C-104"
+Contract,Index price not applied,SAP_MY,MY01,5105601142,4500011356,2026-07-22,S001,PP-H200,C-101,923.31,,,Paid 6050.00 vs contract 5960.00 MYR per t (C-101)
+Contract,Index price not applied,SAP_MY,MY01,5105601140,4500011352,2026-07-29,S001,PP-H200,C-101,904.84,,,Paid 6050.00 vs contract 5960.00 MYR per t (C-101)
+Contract,Index price not applied,SAP_MY,MY01,5105601201,4500011437,2026-09-06,S001,PP-H200,C-101,987.31,,,Paid 6050.00 vs contract 5960.00 MYR per t (C-101)
+Contract,Index price not applied,SAP_MY,MY01,5105601199,4500011434,2026-09-07,S001,PP-H200,C-101,326.36,,,Paid 6352.50 vs contract 6258.00 MYR per t (C-101)
+Contract,Index price not applied,SAP_MY,MY01,5105601206,4500011442,2026-09-11,S001,PP-H200,C-101,749.62,,,Paid 6050.00 vs contract 5960.00 MYR per t (C-101)
+Contract,Index price not applied,SAP_MY,MY01,5105601204,4500011438,2026-09-15,S001,PP-H200,C-101,786.19,,,Paid 6050.00 vs contract 5960.00 MYR per t (C-101)
+Contract,Index price not applied,SAP_MY,MY01,5105601261,4500011515,2026-10-10,S001,PP-H200,C-101,1739.97,,,Paid 6050.00 vs contract 5960.00 MYR per t (C-101)
+Contract,Index price not applied,SAP_MY,MY01,5105601257,4500011511,2026-10-16,S001,PP-H200,C-101,777.43,,,Paid 6050.00 vs contract 5960.00 MYR per t (C-101)
+Contract,Off-contract buying,SAP_MY,MY01,5105600090,4500010112,2025-02-14,S007,FIBC,C-104,428.64,,,Paid 49.47 vs contract 47.53 MYR per pcs (C-104)
+Contract,Off-contract buying,SAP_MY,MY01,5105600031,4500010035,2025-02-15,S007,FIBC,C-104,554.6,,,Paid 49.06 vs contract 47.53 MYR per pcs (C-104)
+Contract,Off-contract buying,SAP_MY,MY01,5105600092,4500010112,2025-03-05,S007,FIBC,C-104,313.92,,,Paid 49.47 vs contract 47.53 MYR per pcs (C-104)
+Contract,Off-contract buying,SAP_MY,MY01,5105600154,4500010181,2025-03-20,S007,FIBC,C-104,640.19,,,Paid 49.39 vs contract 47.53 MYR per pcs (C-104)
+Contract,Off-contract buying,SAP_MY,MY01,5105600214,4500010250,2025-04-12,S007,FIBC,C-104,1372.52,,,Paid 49.93 vs contract 47.53 MYR per pcs (C-104)
+Contract,Off-contract buying,SAP_MY,MY01,5105600280,4500010323,2025-05-22,S007,FIBC,C-104,766.06,,,Paid 49.88 vs contract 47.53 MYR per pcs (C-104)
+Contract,Off-contract buying,SAP_MY,MY01,5105600346,4500010410,2025-06-28,S007,FIBC,C-104,402.8,,,Paid 49.50 vs contract 47.53 MYR per pcs (C-104)
+Contract,Off-contract buying,SAP_MY,MY01,5105600348,4500010410,2025-07-17,S007,FIBC,C-104,243.25,,,Paid 49.50 vs contract 47.53 MYR per pcs (C-104)
+Contract,Off-contract buying,SAP_MY,MY01,5105600411,4500010488,2025-07-23,S007,FIBC,C-104,564.82,,,Paid 49.14 vs contract 47.53 MYR per pcs (C-104)
+Contract,Off-contract buying,ERP_PEN,MY02,PG-7698,,2025-08-12,S015,GLOVES,C-109,61.5,,,Paid 34.00 vs contract 29.00 MYR per box (C-109)
+Contract,Off-contract buying,SAP_MY,MY01,5105600469,4500010569,2025-08-31,S007,FIBC,C-104,778.22,,,Paid 49.43 vs contract 47.53 MYR per pcs (C-104)
+Contract,Off-contract buying,SAP_MY,MY01,5105600537,4500010644,2025-09-30,S007,FIBC,C-104,1024.15,,,Paid 49.30 vs contract 47.53 MYR per pcs (C-104)
+Contract,Off-contract buying,SAP_MY,MY01,5105600584,4500010712,2025-10-28,S007,FIBC,C-104,685.38,,,Paid 49.76 vs contract 47.53 MYR per pcs (C-104)
+Contract,Off-contract buying,SAP_MY,MY01,5105600644,4500010791,2025-11-27,S007,FIBC,C-104,505.98,,,Paid 49.75 vs contract 47.53 MYR per pcs (C-104)
+Contract,Off-contract buying,SAP_MY,MY01,5105600701,4500010869,2026-01-08,S007,FIBC,C-104,933.23,,,Paid 49.42 vs contract 47.53 MYR per pcs (C-104)
+Contract,Off-contract buying,ERP_PEN,MY02,PG-7700,,2026-01-19,S015,GLOVES,C-109,102.76,,,Paid 34.00 vs contract 29.00 MYR per box (C-109)
+Contract,Off-contract buying,SAP_MY,MY01,5105600769,4500010936,2026-02-04,S007,FIBC,C-111,1126.25,,,Paid 49.49 vs contract 45.60 MYR per pcs (C-111)
+Contract,Off-contract buying,SAP_MY,MY01,5105600770,4500010936,2026-02-26,S007,FIBC,C-111,804.46,,,Paid 49.49 vs contract 45.60 MYR per pcs (C-111)
+Contract,Off-contract buying,SAP_MY,MY01,5105600831,4500011000,2026-03-03,S007,FIBC,C-111,2345.88,,,Paid 49.49 vs contract 45.60 MYR per pcs (C-111)
+Contract,Off-contract buying,SAP_MY,MY01,5105601400,4500011751,2026-03-17,S011,BUAC,C-102,3745.98,,,Paid 7800.00 vs contract 6900.00 MYR per t (C-102)
+Contract,Off-contract buying,SAP_MY,MY01,5105600903,4500011078,2026-03-30,S007,FIBC,C-111,1430.65,,,Paid 50.18 vs contract 45.60 MYR per pcs (C-111)
+Contract,Off-contract buying,ERP_PEN,MY02,PG-7703,,2026-05-07,S015,GLOVES,C-109,102.41,,,Paid 34.00 vs contract 29.00 MYR per box (C-109)
+Contract,Off-contract buying,SAP_MY,MY01,5105600969,4500011155,2026-05-18,S007,FIBC,C-111,1879.38,,,Paid 49.77 vs contract 45.60 MYR per pcs (C-111)
+Contract,Off-contract buying,SAP_MY,MY01,5105601403,4500011753,2026-06-02,S011,BUAC,C-102,1489.46,,,Paid 7800.00 vs contract 6900.00 MYR per t (C-102)
+Contract,Off-contract buying,SAP_MY,MY01,5105601030,4500011235,2026-06-04,S007,FIBC,C-111,2433.6,,,Paid 49.96 vs contract 45.60 MYR per pcs (C-111)
+Contract,Off-contract buying,SAP_MY,MY01,5105601102,4500011317,2026-07-03,S007,FIBC,C-111,2012.57,,,Paid 49.69 vs contract 45.60 MYR per pcs (C-111)
+Contract,Off-contract buying,SAP_MY,MY01,5105601168,4500011394,2026-07-30,S007,FIBC,C-111,1507.83,,,Paid 50.19 vs contract 45.60 MYR per pcs (C-111)
+Contract,Off-contract buying,SAP_MY,MY01,5105601232,4500011477,2026-08-23,S007,FIBC,C-111,2390.33,,,Paid 49.75 vs contract 45.60 MYR per pcs (C-111)
+Contract,Off-contract buying,SAP_MY,MY01,5105601404,4500011756,2026-08-27,S011,BUAC,C-102,3699.18,,,Paid 7800.00 vs contract 6900.00 MYR per t (C-102)
+Contract,Off-contract buying,ERP_PEN,MY02,PG-7704,,2026-10-02,S015,GLOVES,C-109,41.13,,,Paid 34.00 vs contract 29.00 MYR per box (C-109)
+Contract,Off-contract buying,SAP_MY,MY01,5105601283,4500011546,2026-10-14,S007,FIBC,C-111,2350.29,,,Paid 50.17 vs contract 45.60 MYR per pcs (C-111)
+Contract,Off-contract buying,SAP_MY,MY01,5105601405,4500011759,2026-10-27,S011,BUAC,C-102,2961.65,,,Paid 7800.00 vs contract 6900.00 MYR per t (C-102)
+Contract,Off-contract buying,SAP_MY,MY01,5105601345,4500011624,2026-11-11,S007,FIBC,C-111,1519.15,,,Paid 50.59 vs contract 45.60 MYR per pcs (C-111)
+Contract,Paid above contract price,SAP_MY,MY01,5105600549,4500010662,2025-09-24,S014,GLOVES,C-109,39.33,,,Paid 31.50 vs contract 29.00 MYR per box (C-109)
+Contract,Paid above contract price,SAP_MY,MY01,5105600548,4500010659,2025-10-01,S014,GLOVES,C-109,100.22,,,Paid 31.50 vs contract 29.00 MYR per box (C-109)
+Contract,Paid above contract price,SAP_MY,MY01,5105600550,4500010662,2025-10-06,S014,GLOVES,C-109,25.57,,,Paid 31.50 vs contract 29.00 MYR per box (C-109)
+Contract,Paid above contract price,SAP_MY,MY01,5105600597,4500010741,2025-10-25,S014,GLOVES,C-109,39.88,,,Paid 31.50 vs contract 29.00 MYR per box (C-109)
+Contract,Paid above contract price,SAP_MY,MY01,5105600809,4500010972,2026-03-03,S003,BUAC,C-102,1238.25,,,Paid 7250.00 vs contract 6900.00 MYR per t (C-102)
+Contract,Paid above contract price,SAP_MY,MY01,5105600810,4500010974,2026-03-07,S003,BUAC,C-102,1820.96,,,Paid 7250.00 vs contract 6900.00 MYR per t (C-102)
+Contract,Paid above contract price,ERP_PEN,MY02,PG-7423,,2026-03-09,S001,PP-C300,C-108,1560.83,,,Paid 6400.00 vs contract 6100.00 MYR per t (C-108)
+Contract,Paid above contract price,SAP_MY,MY01,5105600806,4500010970,2026-03-09,S003,BUAC,C-102,1820.96,,,Paid 7250.00 vs contract 6900.00 MYR per t (C-102)
+Contract,Paid above contract price,ERP_PEN,MY02,PG-7418,,2026-03-14,S001,PP-C300,C-108,1435.96,,,Paid 6400.00 vs contract 6100.00 MYR per t (C-108)
+Contract,Paid above contract price,ERP_PEN,MY02,PG-7427,,2026-03-18,S001,PP-C300,C-108,2122.72,,,Paid 6400.00 vs contract 6100.00 MYR per t (C-108)
+Contract,Paid above contract price,SAP_MY,MY01,5105600877,4500011046,2026-03-31,S003,BUAC,C-102,1165.42,,,Paid 7250.00 vs contract 6900.00 MYR per t (C-102)
+Contract,Paid above contract price,SAP_MY,MY01,5105600875,4500011045,2026-04-16,S003,BUAC,C-102,2594.47,,,Paid 7250.00 vs contract 6900.00 MYR per t (C-102)
+Contract,Paid above contract price,SAP_TH,TH01,5105700712,4510020892,2026-04-26,S009,AO1010,C-105,333.21,,,Paid 158.00 vs contract 152.00 THB per kg (C-105)
+Contract,Paid above contract price,SAP_TH,TH01,5105700708,4510020890,2026-05-03,S009,AO1010,C-105,122.3,,,Paid 158.00 vs contract 152.00 THB per kg (C-105)
+Contract,Paid above contract price,SAP_TH,TH01,5105700711,4510020890,2026-05-15,S009,AO1010,C-105,122.46,,,Paid 158.00 vs contract 152.00 THB per kg (C-105)
+Contract,Paid above contract price,SAP_TH,TH01,5105700760,4510020943,2026-06-05,S009,AO1010,C-105,364.88,,,Paid 158.00 vs contract 152.00 THB per kg (C-105)
+Process,Invoice without PO,SAP_MY,MY01,5105601407,,2025-04-17,S014,LAB-MISC,,,699.39,,No purchase order: LabServe Scientific Sdn Bhd
+Process,Invoice without PO,SAP_MY,MY01,5105601408,,2025-09-02,S012,MRO-SERVICE,,,1790.55,,No purchase order: Eastern Valve & Pump Sdn Bhd
+Process,Invoice without PO,SAP_MY,MY01,5105601410,,2025-11-20,S013,PALLET,,,1059.43,,No purchase order: Pacific Rim Trading
+Process,Invoice without PO,SAP_MY,MY01,5105601412,,2026-02-11,S014,LAB-MISC,,,616.22,,No purchase order: LabServe Scientific Sdn Bhd
+Process,Invoice without PO,SAP_MY,MY01,5105601414,,2026-06-25,S012,MRO-SERVICE,,,2565.19,,No purchase order: Eastern Valve & Pump Sdn Bhd
+Process,Invoice without PO,SAP_MY,MY01,5105601416,,2026-09-30,S015,PPE,,,380.99,,No purchase order: Penang Industrial Supplies
+Process,PO raised after invoice,SAP_MY,MY01,5105600600,4500010745,2025-10-28,S014,REAGENT,,,382.88,,"PO dated 2025-11-06, invoice dated 2025-10-28"
+Process,PO raised after invoice,SAP_MY,MY01,5105600666,4500010825,2025-12-09,S014,REAGENT,,,173.61,,"PO dated 2025-12-16, invoice dated 2025-12-09"
+Process,PO raised after invoice,SAP_MY,MY01,5105600797,4500010959,2026-02-15,S012,SEAL,,,1148.7,,"PO dated 2026-02-22, invoice dated 2026-02-15"
+Process,PO raised after invoice,SAP_MY,MY01,5105601367,4500011655,2026-11-09,S014,GLOVES,,,423.86,,"PO dated 2026-11-18, invoice dated 2026-11-09"

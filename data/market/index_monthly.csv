@@ -1,0 +1,237 @@
+month,index_code,index_name,unit,value
+2022-01,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,1028
+2022-01,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,118.3
+2022-01,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1177
+2022-01,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,2592
+2022-02,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,1024
+2022-02,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,117.5
+2022-02,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1187
+2022-02,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,2441
+2022-03,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,1048
+2022-03,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,117.3
+2022-03,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1168
+2022-03,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,2265
+2022-04,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,1026
+2022-04,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,117.3
+2022-04,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1160
+2022-04,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,2102
+2022-05,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,1028
+2022-05,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,115.4
+2022-05,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1132
+2022-05,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,1908
+2022-06,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,1045
+2022-06,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,116.0
+2022-06,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1142
+2022-06,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,1734
+2022-07,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,1036
+2022-07,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,115.8
+2022-07,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1117
+2022-07,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,1623
+2022-08,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,1025
+2022-08,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,115.9
+2022-08,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1108
+2022-08,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,1392
+2022-09,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,999
+2022-09,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,114.7
+2022-09,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1117
+2022-09,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,1246
+2022-10,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,981
+2022-10,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,113.8
+2022-10,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1092
+2022-10,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,1101
+2022-11,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,963
+2022-11,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,114.1
+2022-11,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1096
+2022-11,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,863
+2022-12,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,962
+2022-12,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,114.4
+2022-12,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1053
+2022-12,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,882
+2023-01,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,958
+2023-01,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,112.7
+2023-01,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1079
+2023-01,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,878
+2023-02,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,946
+2023-02,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,113.3
+2023-02,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1072
+2023-02,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,894
+2023-03,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,980
+2023-03,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,112.6
+2023-03,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1056
+2023-03,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,828
+2023-04,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,977
+2023-04,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,111.6
+2023-04,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1039
+2023-04,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,818
+2023-05,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,869
+2023-05,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,111.3
+2023-05,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1054
+2023-05,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,789
+2023-06,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,869
+2023-06,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,111.3
+2023-06,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1047
+2023-06,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,844
+2023-07,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,863
+2023-07,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,109.3
+2023-07,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1023
+2023-07,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,722
+2023-08,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,864
+2023-08,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,111.0
+2023-08,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1024
+2023-08,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,748
+2023-09,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,868
+2023-09,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,110.3
+2023-09,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1022
+2023-09,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,763
+2023-10,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,862
+2023-10,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,109.9
+2023-10,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,982
+2023-10,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,784
+2023-11,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,859
+2023-11,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,109.5
+2023-11,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,980
+2023-11,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,740
+2023-12,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,857
+2023-12,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,107.7
+2023-12,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1009
+2023-12,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,785
+2024-01,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,840
+2024-01,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,109.4
+2024-01,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1024
+2024-01,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,760
+2024-02,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,866
+2024-02,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,109.0
+2024-02,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1022
+2024-02,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,797
+2024-03,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,868
+2024-03,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,108.7
+2024-03,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1039
+2024-03,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,773
+2024-04,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,879
+2024-04,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,109.7
+2024-04,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1049
+2024-04,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,765
+2024-05,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,883
+2024-05,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,109.3
+2024-05,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1030
+2024-05,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,1643
+2024-06,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,916
+2024-06,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,109.0
+2024-06,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1054
+2024-06,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,1538
+2024-07,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,892
+2024-07,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,110.3
+2024-07,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1056
+2024-07,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,1511
+2024-08,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,897
+2024-08,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,110.2
+2024-08,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1046
+2024-08,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,1424
+2024-09,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,882
+2024-09,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,110.6
+2024-09,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1056
+2024-09,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,1330
+2024-10,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,882
+2024-10,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,111.0
+2024-10,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1080
+2024-10,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,1258
+2024-11,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,864
+2024-11,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,110.7
+2024-11,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1056
+2024-11,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,1193
+2024-12,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,863
+2024-12,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,111.4
+2024-12,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1086
+2024-12,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,1026
+2025-01,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,863
+2025-01,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,111.5
+2025-01,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1070
+2025-01,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,1016
+2025-02,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,883
+2025-02,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,112.0
+2025-02,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1072
+2025-02,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,993
+2025-03,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,928
+2025-03,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,112.1
+2025-03,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1064
+2025-03,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,1000
+2025-04,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,918
+2025-04,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,112.1
+2025-04,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1038
+2025-04,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,986
+2025-05,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,944
+2025-05,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,111.7
+2025-05,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1079
+2025-05,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,1018
+2025-06,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,951
+2025-06,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,113.5
+2025-06,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1060
+2025-06,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,981
+2025-07,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,942
+2025-07,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,113.0
+2025-07,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1103
+2025-07,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,919
+2025-08,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,953
+2025-08,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,112.3
+2025-08,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1102
+2025-08,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,945
+2025-09,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,939
+2025-09,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,114.4
+2025-09,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1094
+2025-09,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,983
+2025-10,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,939
+2025-10,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,114.3
+2025-10,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1093
+2025-10,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,1012
+2025-11,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,939
+2025-11,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,114.6
+2025-11,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1130
+2025-11,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,941
+2025-12,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,941
+2025-12,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,115.2
+2025-12,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1092
+2025-12,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,984
+2026-01,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,942
+2026-01,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,116.3
+2026-01,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1067
+2026-01,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,924
+2026-02,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,943
+2026-02,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,115.9
+2026-02,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1072
+2026-02,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,921
+2026-03,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,950
+2026-03,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,117.4
+2026-03,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1105
+2026-03,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,931
+2026-04,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,937
+2026-04,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,116.9
+2026-04,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1093
+2026-04,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,990
+2026-05,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,925
+2026-05,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,119.0
+2026-05,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1094
+2026-05,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,942
+2026-06,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,906
+2026-06,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,119.5
+2026-06,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1077
+2026-06,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,927
+2026-07,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,916
+2026-07,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,118.8
+2026-07,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1097
+2026-07,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,912
+2026-08,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,904
+2026-08,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,117.2
+2026-08,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1094
+2026-08,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,929
+2026-09,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,864
+2026-09,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,114.6
+2026-09,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1074
+2026-09,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,933
+2026-10,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,863
+2026-10,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,111.5
+2026-10,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1038
+2026-10,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,916
+2026-11,PROP_CFR_SEA,Propylene CFR Southeast Asia,USD/t,811
+2026-11,RESIN_FS_IDX,Resin feedstock index (2021=100),index points,109.9
+2026-11,BUAC_CFR_ASIA,Butyl acetate CFR Asia,USD/t,1072
+2026-11,FRT_IA_40FT,"Sea freight intra-Asia, 40ft container",USD/FEU,907

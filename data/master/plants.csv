@@ -1,0 +1,4 @@
+plant_code,plant_name,country,source_system,local_currency
+MY01,Pasir Gudang,MY,SAP_MY,MYR
+TH01,Map Ta Phut,TH,SAP_TH,THB
+MY02,Penang compounding,MY,ERP_PEN (local ERP),MYR
