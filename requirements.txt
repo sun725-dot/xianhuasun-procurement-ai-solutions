@@ -4,5 +4,7 @@ psycopg2-binary>=2.9
 python-dotenv>=1.0
 openpyxl>=3.1
 rapidfuzz>=3.0
+scipy>=1.10
+streamlit>=1.30
 # optional, only for the LLM fallback in supplier naming
 # anthropic>=0.40

@@ -95,6 +95,10 @@ python -m src.contract_qa "How many days notice to stop the Pacific Resin contra
 # at least 120 days before the end date. [C-103 §10 Validity, renewal and notice]
 ```
 
+Buyers use it in the browser, not the terminal: `python -m streamlit run app_contract_qa.py` opens a page with example questions, the cited answer and the clauses behind it.
+
+![Contract Q&A page](docs/contract_qa_app.png)
+
 | Test (18 questions, `answer_key/rag_questions.csv`) | Result |
 |---|---|
 | Right contract and section | 16 / 18 |
