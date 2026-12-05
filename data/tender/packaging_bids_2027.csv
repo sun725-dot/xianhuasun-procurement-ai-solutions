@@ -1,0 +1,8 @@
+bid_id,supplier,lot,price,currency,price_per,incoterm,freight_per_unit,capacity_per_year,lead_time_days,notes
+B-01,Harbour Packaging,FIBC,44200,MYR,"1,000 pc",DAP Pasir Gudang,0,90000,10,Incumbent (C-111)
+B-02,ProFlex Packaging,FIBC,43.50,MYR,pc,DAP Pasir Gudang,0,100000,12,Currently buying off-contract
+B-03,Johor Sacks Sdn Bhd,FIBC,46.90,MYR,pc,DAP Pasir Gudang,0,40000,8,New bidder
+B-04,Siam FlexiPack Co. Ltd.,FIBC,290,THB,pc,FCA Laem Chabang,1.66,80000,21,"New bidder; sea freight 4,150 MYR per container of 2,500 bags = 1.66 MYR/bag"
+B-05,Harbour Packaging,PALLET,57.50,MYR,pc,DAP Pasir Gudang,0,12000,7,Incumbent
+B-06,ProFlex Packaging,PALLET,56.00,MYR,pc,DAP Pasir Gudang,0,10000,7,
+B-07,Pacific Rim Trading,PALLET,54.00,MYR,pc,FCA Penang,1.80,8000,5,Road freight Penang to Pasir Gudang 1.80 MYR per pallet

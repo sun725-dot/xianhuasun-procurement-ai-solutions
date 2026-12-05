@@ -1,4 +1,4 @@
-"""Kemora pipeline: load raw, staging + data quality, supplier matching, core model, spend cube, contract checks, price outlook, claim defence, contract Q&A."""
+"""Kemora pipeline: load raw, staging + data quality, supplier matching, core model, spend cube, contract checks, price outlook, claim defence, contract Q&A, supplier base, award optimiser."""
 
 from pathlib import Path
 import pandas as pd
@@ -9,6 +9,8 @@ from src.check_contracts import main as check_contracts
 from src.price_outlook import main as price_outlook
 from src.check_claims import main as check_claims
 from src.contract_qa import main as contract_qa
+from src.supplier_base import main as supplier_base
+from src.award_optimiser import main as award_optimiser
 
 PROJECT = Path(__file__).resolve().parent
 SQL_DIR = PROJECT / "sql"
@@ -71,16 +73,18 @@ def export_cube():
 
 
 def main():
-    print("1/10 Drop views");                          reset_views()
-    print("2/10 Load raw files");                      load_raw()
-    print("3/10 Staging + data-quality rules");        run_sql_files("1_stg")
-    print("4/10 Supplier matching");                   match_suppliers()
-    print("5/10 Core model, cube, contract checks"); run_sql_files("2_core"); run_sql_files("3_mart")
-    print("6/10 Reconcile + export");                  reconcile(); export_cube()
-    print("7/10 Contract monitoring findings");        check_contracts()
-    print("8/10 Price outlook: index forecast + backtest"); price_outlook()
-    print("9/10 Price-claim defence");                 check_claims()
-    print("10/10 Contract Q&A: index + test questions"); contract_qa()
+    print("1/12 Drop views");                          reset_views()
+    print("2/12 Load raw files");                      load_raw()
+    print("3/12 Staging + data-quality rules");        run_sql_files("1_stg")
+    print("4/12 Supplier matching");                   match_suppliers()
+    print("5/12 Core model, cube, contract checks"); run_sql_files("2_core"); run_sql_files("3_mart")
+    print("6/12 Reconcile + export");                  reconcile(); export_cube()
+    print("7/12 Contract monitoring findings");        check_contracts()
+    print("8/12 Price outlook: index forecast + backtest"); price_outlook()
+    print("9/12 Price-claim defence");                 check_claims()
+    print("10/12 Contract Q&A: index + test questions"); contract_qa()
+    print("11/12 Supplier base: concentration and levers"); supplier_base()
+    print("12/12 Packaging tender: bids + award optimiser"); award_optimiser()
     print("Pipeline finished.")
 
 

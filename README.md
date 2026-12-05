@@ -14,6 +14,8 @@ Every step is tested against an answer key, because the data is synthetic and th
 | Price outlook | 4 market indices forecast 6 months ahead; models must beat the naive forecast in a rolling backtest |
 | Price-claim defence | 6 supplier claims checked; €1.18m per year of unsupported increases pushed back; 6/6 verdicts match |
 | Contract Q&A (RAG) | 12 contracts, 144 sections; right clause for 16 of 18 test questions, with a citation |
+| Supplier base | 9 categories above €100k: 4 to tender, 4 single-source risks, 1 dual-source chance |
+| Packaging tender + award optimiser | €117,842 per year saved (8.6%) with a 70% supply-security cap; checked by brute force |
 
 ## Architecture
 
@@ -46,6 +48,8 @@ All SQL objects are views, rebuilt on every run in file-name order, so a run is 
 | 8 Price outlook | Forecast + rolling backtest for 4 indices → `core.index_forecast` | — |
 | 9 Price-claim defence | Contract right + market evidence per claim → `output/claim_check.csv` | — |
 | 10 Contract Q&A | Index the 12 contracts; answer 18 test questions → `output/rag_evaluation.csv` | — |
+| 11 Supplier base | Concentration, qualified alternatives and lever per category → `mart.supplier_base` | — |
+| 12 Packaging tender | Normalise bids, optimise the award → `output/tender_award.csv` | The solver finds no feasible award |
 
 ## Methods
 
@@ -99,6 +103,25 @@ python -m src.contract_qa "How many days notice to stop the Pacific Resin contra
 
 The two misses show the limits of keyword search: "end" did not match "valid to" (synonym), and "ethyl acetate" matched the butyl acetate contract (partial name). Next step: hybrid search with embeddings (pgvector), and a check that the product or supplier in the question appears in the retrieved clause.
 
+**Supplier base, tender and award optimiser (Module 6).** For each category: number of suppliers, top-supplier share, qualified alternatives, and a lever — qualify a second supplier (single source, no alternative), dual-source (alternative already qualified), or consolidate through a tender (fragmented).
+
+| Category | Spend € | Suppliers | Top share | Lever |
+|---|---|---|---|---|
+| Polymers – PP | 12.4m | 1 | 100% | Dual-source part of the volume (Nordwerk qualified) |
+| Resins | 11.8m | 1 | 100% | Risk: qualify a second supplier |
+| Solvents | 5.2m | 2 | 98% | Risk: qualify a second supplier |
+| Bulk bags (FIBC) | 2.2m | 2 | 72% | Consolidate through a tender |
+| Pallets | 0.34m | 3 | 59% | Consolidate through a tender |
+
+The packaging tender (FIBC + pallets, 7 bids) is made comparable first: MYR and THB, "per 1,000 pc" and "per pc", FCA plus freight and DAP all become one landed € price per unit. A linear program (scipy `linprog`) then picks the award with the lowest cost, meeting demand, capacity, qualification and a 70% maximum share per supplier.
+
+| Scenario | Cost per year € | vs today |
+|---|---|---|
+| Today (last 12 months at prices paid) | 1,367,861 | — |
+| Award: qualified suppliers, max 70% each | 1,250,019 | −117,842 (−8.6%) |
+| Same, without the 70% rule | 1,247,826 | the rule costs 2,193 |
+| If the cheapest new bidder passes qualification | 1,179,790 | a further −70,229 |
+
 ## Validation
 
 | Test | Result |
@@ -107,6 +130,7 @@ The two misses show the limits of keyword search: "end" did not match "valid to"
 | Contract and invoice findings vs `answer_key/contract_findings_key.csv` | 70/70 found (recall), 0 flags outside the key (precision) |
 | Claim verdicts vs `answer_key/claims_key.csv` | 6/6 |
 | Contract Q&A: right clause / fact in answer / correct "not found" | 16/18, 13/15, 2/3 |
+| Award optimiser vs brute-force search over all splits (1% steps) | Same optimum (difference < 0.1%) |
 | Forecast models vs naive benchmark (rolling backtest, Jan 2024 – Nov 2026) | Best model per index never worse than naive |
 | Traps that must not be flagged | 11 small orders with a legitimate +5% surcharge, 3 lines inside the 0.5% tolerance: none flagged |
 
@@ -149,8 +173,8 @@ The first run stops at supplier review: fill the `decision` column in `review/su
 | 3 | Contract monitoring, maverick buying, invoice anomalies | Done |
 | 4 | Price-claim defence and price outlook (forecast with backtest) | Done |
 | 5 | Contract Q&A (RAG: full-text retrieval, guardrail, citations) | Done; next: hybrid search with pgvector |
-| 6 | Supplier fragmentation → tender assistant → award optimiser | Next |
-| 7 | Negotiation agent with buyer approval and token-cost control | Planned |
+| 6 | Supplier base → tender bid normalisation → award optimiser | Done |
+| 7 | Negotiation agent with buyer approval and token-cost control | Designed (see demo); not built |
 
 ## Data
 
