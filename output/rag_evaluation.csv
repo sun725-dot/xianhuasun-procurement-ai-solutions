@@ -1,0 +1,19 @@
+question,expected,got,coverage,right_clause,answer_has_fact,answer,tokens_in,tokens_out
+What is the notice period for the Selatan PP homopolymer contract?,C-101 §10,C-101 §10,0.83,True,True,"The contract renews automatically for 12 months unless either party gives written notice at least 90 days before the end date. [C-101 §10 Validity, renewal and notice]",0,0
+Can Kinta Logistics add a peak-season surcharge to sea freight?,C-106 §5,C-106 §5,1.0,True,True,"No bunker, peak-season, currency or other surcharges may be added during the validity period. [C-106 §5 Surcharges]",0,0
+How is the resin R-40 price adjusted?,C-103 §4,C-103 §4,1.0,True,True,"Only if the average index of the previous quarter is more than 3% above 112.4: price = 78,850 x (1 + 55% x index change), rounded to 10 THB. [C-103 §4 Price adjustment]",0,0
+Does the resin R-40 price go down when the index falls?,C-103 §4,C-103 §4,0.71,True,False,"Only if the average index of the previous quarter is more than 3% above 112.4: price = 78,850 x (1 + 55% x index change), rounded to 10 THB. [C-103 §4 Price adjustment]",0,0
+What are the payment terms for butyl acetate from Orient Solvents?,C-102 §8,C-102 §8,1.0,True,True,"Payment 45 days after the invoice date, by bank transfer. [C-102 §8 Payment terms]",0,0
+What surcharge applies to small orders of PP homopolymer?,C-101 §5,C-101 §5,0.67,True,True,Surcharge: +5% for orders below 20 t. [C-101 §5 Surcharges],0,0
+What is the penalty for late delivery of PP homopolymer?,C-101 §7,C-101 §7,1.0,True,True,"Late delivery: penalty of 0.5% of the order value per day of delay, capped at 5%. [C-101 §7 Delivery]",0,0
+What must Siam Additives provide to change the AO-1010 price at renewal?,C-105 §3,C-105 §3,0.89,True,True,"Any price change proposed for a renewal period must be supported by a cost breakdown showing raw material, energy and labour cost changes. [C-105 §3 Price]",0,0
+Which contract replaced C-104 for FIBC bulk bags?,C-111 §6,C-111 §6,1.0,True,True,"This contract replaces contract C-104, which ended on 31 December 2025. [C-111 §6 Volume and ordering]",0,0
+How much is charged for truck waiting time in Thailand?,C-112 §7,C-112 §7,0.83,True,True,Waiting time beyond 2 hours at loading or unloading is charged at 300 THB per hour. [C-112 §7 Delivery],0,0
+Does the nitrile glove price apply to the Penang plant?,C-109 §6|1,C-109 §6,0.83,True,True,The price applies to both Malaysian plants. [C-109 §6 Volume and ordering],0,0
+How much credit do we get for returned steel drums?,C-107 §3,C-107 §3,0.67,True,True,Returned drums in good condition are credited at 120 THB per drum. [C-107 §3 Price],0,0
+Can Kemora buy UV-770 from other suppliers?,C-110 §6,C-110 §6,1.0,True,True,Kemora may buy up to 20% of its UV-770 needs from other suppliers without breaching this contract. [C-110 §6 Volume and ordering],0,0
+When does the Pacific Resin contract end?,C-103 §10,C-103 §11,1.0,False,False,Either party may end the contract with 30 days' written notice if the other party seriously breaches it and does not fix the breach within 30 days. [C-103 §11 Termination],0,0
+Does the butyl acetate contract renew automatically?,C-102 §10,C-102 §10,1.0,True,True,"The contract does not renew automatically. [C-102 §10 Validity, renewal and notice]",0,0
+What is the warranty period for pump seals?,NOT_FOUND §,NOT_FOUND §None,0.25,True,True,Not found in the contracts.,0,0
+Who is the account manager at Siam Additives?,NOT_FOUND §,NOT_FOUND §None,0.5,True,True,Not found in the contracts.,0,0
+What is the price of ethyl acetate?,NOT_FOUND §,C-102 §4,0.67,False,False,The price is fixed for the whole validity period. [C-102 §4 Price adjustment],0,0

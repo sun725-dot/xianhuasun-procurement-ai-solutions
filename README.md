@@ -13,6 +13,7 @@ Every step is tested against an answer key, because the data is synthetic and th
 | Contract monitoring | €68,810 paid above contract; 70/70 planted issues found, 0 false alarms |
 | Price outlook | 4 market indices forecast 6 months ahead; models must beat the naive forecast in a rolling backtest |
 | Price-claim defence | 6 supplier claims checked; €1.18m per year of unsupported increases pushed back; 6/6 verdicts match |
+| Contract Q&A (RAG) | 12 contracts, 144 sections; right clause for 16 of 18 test questions, with a citation |
 
 ## Architecture
 
@@ -27,7 +28,7 @@ data/ (CSV, Excel)  →  raw  →  stg  →  core  →  mart  →  output/*.csv 
 | `stg` | One shape for three ERPs: dates, numbers, units, MYR/THB → EUR | `sql/1_stg/` |
 | `dq` | Data-quality issues (remove, quarantine, info) and the load log | `sql/1_stg/05_dq_issues.sql` |
 | `core` | Suppliers, materials, contracts, allowed contract prices, fact table | `src/match_suppliers.py`, `sql/2_core/` |
-| `mart` | Spend cube, contract flags, invoice anomalies | `sql/3_mart/` |
+| `mart` | Spend cube, contract flags, invoice anomalies, forecast backtest, claim check | `sql/3_mart/`, `src/` |
 
 All SQL objects are views, rebuilt on every run in file-name order, so a run is idempotent.
 
@@ -44,6 +45,7 @@ All SQL objects are views, rebuilt on every run in file-name order, so a run is 
 | 7 Contract findings | Summary, answer-key check, `output/contract_findings.csv` | — |
 | 8 Price outlook | Forecast + rolling backtest for 4 indices → `core.index_forecast` | — |
 | 9 Price-claim defence | Contract right + market evidence per claim → `output/claim_check.csv` | — |
+| 10 Contract Q&A | Index the 12 contracts; answer 18 test questions → `output/rag_evaluation.csv` | — |
 
 ## Methods
 
@@ -81,6 +83,22 @@ All SQL objects are views, rebuilt on every run in file-name order, so a run is 
 | CL-05 | Siam Additives (AO-1010) | +3.9% | Needs evidence: no index; already over-invoiced since Apr 2026 | 9,264 |
 | CL-06 | Bangkok Drum & Pack (drums) | +3.8% | Needs evidence: no steel index | 29,779 |
 
+**Contract Q&A (Module 5).** Retrieval-augmented generation: find the right clause first, then answer only from it, with a citation. Each contract is split into its 12 numbered sections; every section carries its contract, supplier and product, so a clause about "notice" still knows which contract it belongs to. PostgreSQL full-text search ranks the sections (section title weighted highest). A guardrail answers "Not found in the contracts" when the best section covers less than 60% of the question's words. With an Anthropic API key, Claude Haiku writes the answer from the top 3 sections; without one, the best matching sentence is returned.
+
+```bash
+python -m src.contract_qa "How many days notice to stop the Pacific Resin contract renewing?"
+# The contract renews automatically for 12 months unless either party gives written notice
+# at least 120 days before the end date. [C-103 §10 Validity, renewal and notice]
+```
+
+| Test (18 questions, `answer_key/rag_questions.csv`) | Result |
+|---|---|
+| Right contract and section | 16 / 18 |
+| Answer contains the expected fact (15 answerable) | 13 / 15 |
+| "Not found" when no contract answers it (3) | 2 / 3 |
+
+The two misses show the limits of keyword search: "end" did not match "valid to" (synonym), and "ethyl acetate" matched the butyl acetate contract (partial name). Next step: hybrid search with embeddings (pgvector), and a check that the product or supplier in the question appears in the retrieved clause.
+
 ## Validation
 
 | Test | Result |
@@ -88,6 +106,7 @@ All SQL objects are views, rebuilt on every run in file-name order, so a run is 
 | Supplier groups vs `answer_key/supplier_mapping_key.csv` | 33/33 |
 | Contract and invoice findings vs `answer_key/contract_findings_key.csv` | 70/70 found (recall), 0 flags outside the key (precision) |
 | Claim verdicts vs `answer_key/claims_key.csv` | 6/6 |
+| Contract Q&A: right clause / fact in answer / correct "not found" | 16/18, 13/15, 2/3 |
 | Forecast models vs naive benchmark (rolling backtest, Jan 2024 – Nov 2026) | Best model per index never worse than naive |
 | Traps that must not be flagged | 11 small orders with a legitimate +5% surcharge, 3 lines inside the 0.5% tolerance: none flagged |
 
@@ -129,8 +148,8 @@ The first run stops at supplier review: fill the `decision` column in `review/su
 | 2 | Spend baseline: supplier and material harmonisation, spend cube | Done |
 | 3 | Contract monitoring, maverick buying, invoice anomalies | Done |
 | 4 | Price-claim defence and price outlook (forecast with backtest) | Done |
-| 5 | Contract Q&A (RAG with pgvector) | Next |
-| 6 | Supplier fragmentation → tender assistant → award optimiser | Planned |
+| 5 | Contract Q&A (RAG: full-text retrieval, guardrail, citations) | Done; next: hybrid search with pgvector |
+| 6 | Supplier fragmentation → tender assistant → award optimiser | Next |
 | 7 | Negotiation agent with buyer approval and token-cost control | Planned |
 
 ## Data

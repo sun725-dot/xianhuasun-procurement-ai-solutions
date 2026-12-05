@@ -1,4 +1,4 @@
-"""Kemora pipeline: load raw, staging + data quality, supplier matching, core model, spend cube, contract checks, price outlook, claim defence."""
+"""Kemora pipeline: load raw, staging + data quality, supplier matching, core model, spend cube, contract checks, price outlook, claim defence, contract Q&A."""
 
 from pathlib import Path
 import pandas as pd
@@ -8,6 +8,7 @@ from src.match_suppliers import main as match_suppliers
 from src.check_contracts import main as check_contracts
 from src.price_outlook import main as price_outlook
 from src.check_claims import main as check_claims
+from src.contract_qa import main as contract_qa
 
 PROJECT = Path(__file__).resolve().parent
 SQL_DIR = PROJECT / "sql"
@@ -70,15 +71,16 @@ def export_cube():
 
 
 def main():
-    print("1/9 Drop views");                          reset_views()
-    print("2/9 Load raw files");                      load_raw()
-    print("3/9 Staging + data-quality rules");        run_sql_files("1_stg")
-    print("4/9 Supplier matching");                   match_suppliers()
-    print("5/9 Core model, cube, contract checks"); run_sql_files("2_core"); run_sql_files("3_mart")
-    print("6/9 Reconcile + export");                  reconcile(); export_cube()
-    print("7/9 Contract monitoring findings");        check_contracts()
-    print("8/9 Price outlook: index forecast + backtest"); price_outlook()
-    print("9/9 Price-claim defence");                 check_claims()
+    print("1/10 Drop views");                          reset_views()
+    print("2/10 Load raw files");                      load_raw()
+    print("3/10 Staging + data-quality rules");        run_sql_files("1_stg")
+    print("4/10 Supplier matching");                   match_suppliers()
+    print("5/10 Core model, cube, contract checks"); run_sql_files("2_core"); run_sql_files("3_mart")
+    print("6/10 Reconcile + export");                  reconcile(); export_cube()
+    print("7/10 Contract monitoring findings");        check_contracts()
+    print("8/10 Price outlook: index forecast + backtest"); price_outlook()
+    print("9/10 Price-claim defence");                 check_claims()
+    print("10/10 Contract Q&A: index + test questions"); contract_qa()
     print("Pipeline finished.")
 
 

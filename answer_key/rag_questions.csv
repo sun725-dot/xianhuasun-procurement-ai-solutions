@@ -1,0 +1,19 @@
+question,expected_contract,expected_section,expected_text
+What is the notice period for the Selatan PP homopolymer contract?,C-101,10,90 days
+Can Kinta Logistics add a peak-season surcharge to sea freight?,C-106,5,No bunker
+How is the resin R-40 price adjusted?,C-103,4,3%
+Does the resin R-40 price go down when the index falls?,C-103,4,do not lead to a lower price
+What are the payment terms for butyl acetate from Orient Solvents?,C-102,8,45 days
+What surcharge applies to small orders of PP homopolymer?,C-101,5,+5%
+What is the penalty for late delivery of PP homopolymer?,C-101,7,0.5%
+What must Siam Additives provide to change the AO-1010 price at renewal?,C-105,3,cost breakdown
+Which contract replaced C-104 for FIBC bulk bags?,C-111,6,replaces contract C-104
+How much is charged for truck waiting time in Thailand?,C-112,7,300 THB per hour
+Does the nitrile glove price apply to the Penang plant?,C-109,6|1,both Malaysian plants|Penang
+How much credit do we get for returned steel drums?,C-107,3,120 THB
+Can Kemora buy UV-770 from other suppliers?,C-110,6,20%
+When does the Pacific Resin contract end?,C-103,10,30 June 2027
+Does the butyl acetate contract renew automatically?,C-102,10,does not renew automatically
+What is the warranty period for pump seals?,NOT_FOUND,,
+Who is the account manager at Siam Additives?,NOT_FOUND,,
+What is the price of ethyl acetate?,NOT_FOUND,,
