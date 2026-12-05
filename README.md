@@ -16,6 +16,7 @@ Every step is tested against an answer key, because the data is synthetic and th
 | Contract Q&A (RAG) | 12 contracts, 144 sections; right clause for 16 of 18 test questions, with a citation |
 | Supplier base | 9 categories above €100k: 4 to tender, 4 single-source risks, 1 dual-source chance |
 | Packaging tender + award optimiser | €117,842 per year saved (8.6%) with a 70% supply-security cap; checked by brute force |
+| Negotiation prep agent | Brief + reply draft for each of the 6 claims; every draft checked for invented numbers; approval tier by € at stake |
 
 ## Architecture
 
@@ -50,6 +51,7 @@ All SQL objects are views, rebuilt on every run in file-name order, so a run is 
 | 10 Contract Q&A | Index the 12 contracts; answer 18 test questions → `output/rag_evaluation.csv` | — |
 | 11 Supplier base | Concentration, qualified alternatives and lever per category → `mart.supplier_base` | — |
 | 12 Packaging tender | Normalise bids, optimise the award → `output/tender_award.csv` | The solver finds no feasible award |
+| 13 Negotiation prep agent | Draft brief + email per claim → `output/negotiation/`, approval queue | — |
 
 ## Methods
 
@@ -126,6 +128,14 @@ The packaging tender (FIBC + pallets, 7 bids) is made comparable first: MYR and 
 | Same, without the 70% rule | 1,247,826 | the rule costs 2,193 |
 | If the cheapest new bidder passes qualification | 1,179,790 | a further −70,229 |
 
+**Negotiation prep agent (Module 7).** The agent drafts; a person decides and sends. Code collects the facts from Modules 3–6 (position price, volume, contract clauses quoted word for word, open overcharges by the same supplier, qualified alternatives). A writer turns them into a negotiation brief and a reply email: a template, or a local LLM through Ollama (llama3.2; free, and no contract data leaves the machine). A check rejects any draft that misses the position price or the contract number, or contains a number that is not in the facts; a rejected LLM draft falls back to the template. Each draft waits in `review/agent_approvals.csv` for the right approver, by money at stake: buyer below €50k a year, category manager up to €250k, procurement director above. Nothing is sent automatically. Every run is logged with writer, tokens, seconds and check result.
+
+```bash
+python -m src.negotiation_agent CL-02     # Selatan: counter at the formula price 5,585 MYR/t; asks for a credit note for €12,315 overcharged
+```
+
+Why the LLM only writes: asked "what is a supplier price increase claim?", llama3.2 answered that the buyer asks the supplier for a reduction, which is backwards. The model is useful for wording, not for facts or decisions.
+
 ## Validation
 
 | Test | Result |
@@ -135,6 +145,7 @@ The packaging tender (FIBC + pallets, 7 bids) is made comparable first: MYR and 
 | Claim verdicts vs `answer_key/claims_key.csv` | 6/6 |
 | Contract Q&A: right clause / fact in answer / correct "not found" | 16/18, 13/15, 2/3 |
 | Award optimiser vs brute-force search over all splits (1% steps) | Same optimum (difference < 0.1%) |
+| Agent drafts: position price, contract number, no invented numbers | 6/6 template drafts pass; an LLM draft with an invented price is rejected |
 | Forecast models vs naive benchmark (rolling backtest, Jan 2024 – Nov 2026) | Best model per index never worse than naive |
 | Traps that must not be flagged | 11 small orders with a legitimate +5% surcharge, 3 lines inside the 0.5% tolerance: none flagged |
 
@@ -178,7 +189,7 @@ The first run stops at supplier review: fill the `decision` column in `review/su
 | 4 | Price-claim defence and price outlook (forecast with backtest) | Done |
 | 5 | Contract Q&A (RAG: full-text retrieval, guardrail, citations) | Done; next: hybrid search with pgvector |
 | 6 | Supplier base → tender bid normalisation → award optimiser | Done |
-| 7 | Negotiation agent with buyer approval and token-cost control | Designed (see demo); not built |
+| 7 | Negotiation prep agent: drafts, checks, approval tiers, token log | Done (drafting only; no autonomous sending) |
 
 ## Data
 

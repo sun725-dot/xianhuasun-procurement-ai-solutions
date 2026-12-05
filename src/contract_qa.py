@@ -96,14 +96,19 @@ def llm_answer(question, hits):
 
 
 def ask(question, use_llm=None):
-    use_llm = bool(os.getenv("ANTHROPIC_API_KEY")) if use_llm is None else use_llm
+    key = os.getenv("ANTHROPIC_API_KEY", "")
+    use_llm = (key.startswith("sk-ant-") and "..." not in key) if use_llm is None else use_llm   # a real key only
     hits = retrieve(question)
     if hits.empty or hits.coverage.iloc[0] < MIN_COVERAGE:
         return {"answer": "Not found in the contracts.", "contract_no": "NOT_FOUND", "section_no": None,
                 "coverage": 0 if hits.empty else hits.coverage.iloc[0], "tokens_in": 0, "tokens_out": 0}
     top = hits.iloc[0]
     if use_llm:
-        answer, t_in, t_out = llm_answer(question, hits)
+        try:
+            answer, t_in, t_out = llm_answer(question, hits)
+        except Exception as e:                       # no package, bad key, no internet: fall back, never crash
+            print(f"   LLM not used ({type(e).__name__}); extractive answer instead")
+            answer, t_in, t_out = best_sentence(question, top.body), 0, 0
     else:
         answer, t_in, t_out = best_sentence(question, top.body), 0, 0
     return {"answer": f"{answer} [{top.contract_no} §{top.section_no} {top.section}]",
@@ -116,7 +121,7 @@ def evaluate():
     key = pd.read_csv(KEY_FILE, dtype=str, keep_default_na=False)
     rows = []
     for q in key.itertuples():
-        r = ask(q.question)
+        r = ask(q.question, use_llm=False)          # the pipeline test is always extractive, so it is repeatable
         sections = q.expected_section.split("|") if q.expected_section else [""]
         texts = q.expected_text.split("|") if q.expected_text else []
         if q.expected_contract == "NOT_FOUND":
@@ -139,7 +144,7 @@ def evaluate():
           f"'not found' when nothing to find {nf.right_clause.sum()}/{len(nf)}")
     if not ev.right_clause.all():
         print(ev.loc[~ev.right_clause, ["question", "expected", "got", "coverage"]].to_string(index=False))
-    mode = "Claude " + MODEL if os.getenv("ANTHROPIC_API_KEY") else "extractive (no LLM key set)"
+    mode = "extractive (retrieval only; LLM answers are optional and not part of this test)"
     print(f"   Answer mode: {mode}; tokens used: {ev.tokens_in.sum():,} in, {ev.tokens_out.sum():,} out")
     print("   saved", OUT_FILE.relative_to(PROJECT))
 

@@ -1,4 +1,4 @@
-"""Kemora pipeline: load raw, staging + data quality, supplier matching, core model, spend cube, contract checks, price outlook, claim defence, contract Q&A, supplier base, award optimiser."""
+"""Kemora pipeline: load raw, staging + data quality, supplier matching, core model, spend cube, contract checks, price outlook, claim defence, contract Q&A, supplier base, award optimiser, negotiation prep agent."""
 
 from pathlib import Path
 import pandas as pd
@@ -11,6 +11,7 @@ from src.check_claims import main as check_claims
 from src.contract_qa import main as contract_qa
 from src.supplier_base import main as supplier_base
 from src.award_optimiser import main as award_optimiser
+from src.negotiation_agent import main as negotiation_agent
 
 PROJECT = Path(__file__).resolve().parent
 SQL_DIR = PROJECT / "sql"
@@ -73,18 +74,19 @@ def export_cube():
 
 
 def main():
-    print("1/12 Drop views");                          reset_views()
-    print("2/12 Load raw files");                      load_raw()
-    print("3/12 Staging + data-quality rules");        run_sql_files("1_stg")
-    print("4/12 Supplier matching");                   match_suppliers()
-    print("5/12 Core model, cube, contract checks"); run_sql_files("2_core"); run_sql_files("3_mart")
-    print("6/12 Reconcile + export");                  reconcile(); export_cube()
-    print("7/12 Contract monitoring findings");        check_contracts()
-    print("8/12 Price outlook: index forecast + backtest"); price_outlook()
-    print("9/12 Price-claim defence");                 check_claims()
-    print("10/12 Contract Q&A: index + test questions"); contract_qa()
-    print("11/12 Supplier base: concentration and levers"); supplier_base()
-    print("12/12 Packaging tender: bids + award optimiser"); award_optimiser()
+    print("1/13 Drop views");                          reset_views()
+    print("2/13 Load raw files");                      load_raw()
+    print("3/13 Staging + data-quality rules");        run_sql_files("1_stg")
+    print("4/13 Supplier matching");                   match_suppliers()
+    print("5/13 Core model, cube, contract checks"); run_sql_files("2_core"); run_sql_files("3_mart")
+    print("6/13 Reconcile + export");                  reconcile(); export_cube()
+    print("7/13 Contract monitoring findings");        check_contracts()
+    print("8/13 Price outlook: index forecast + backtest"); price_outlook()
+    print("9/13 Price-claim defence");                 check_claims()
+    print("10/13 Contract Q&A: index + test questions"); contract_qa()
+    print("11/13 Supplier base: concentration and levers"); supplier_base()
+    print("12/13 Packaging tender: bids + award optimiser"); award_optimiser()
+    print("13/13 Negotiation prep agent: drafts for approval"); negotiation_agent()
     print("Pipeline finished.")
 
 
