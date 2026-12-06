@@ -1,6 +1,6 @@
 claim_id,supplier,approver,draft,writer,decision
 CL-01,Pacific Resin,Procurement director,output/negotiation/CL-01_email.md,template,
-CL-02,Selatan Polymers,Procurement director,output/negotiation/CL-02_email.md,ollama llama3.2,
+CL-02,Selatan Polymers,Procurement director,output/negotiation/CL-02_email.md,template,
 CL-03,Orient Solvents,Category manager,output/negotiation/CL-03_email.md,template,
 CL-04,Kinta Logistics,Buyer,output/negotiation/CL-04_email.md,template,
 CL-05,Siam Additives,Buyer,output/negotiation/CL-05_email.md,template,

@@ -6,3 +6,10 @@ run_at,claim_id,writer,tokens_in,tokens_out,seconds,check,note,status
 2026-12-05 23:09:15,CL-05,template,0,0,0.0,pass,,waiting for approval: Buyer
 2026-12-05 23:09:15,CL-06,template,0,0,0.0,pass,,waiting for approval: Buyer
 2026-12-05 23:09:31,CL-02,ollama llama3.2,468,223,6.4,pass,,waiting for approval: Procurement director
+2026-12-06 11:17:59,CL-01,template,0,0,0.0,pass,,waiting for approval: Procurement director
+2026-12-06 11:17:59,CL-02,template,0,0,0.0,pass,,waiting for approval: Procurement director
+2026-12-06 11:17:59,CL-03,template,0,0,0.0,pass,,waiting for approval: Category manager
+2026-12-06 11:17:59,CL-04,template,0,0,0.0,pass,,waiting for approval: Buyer
+2026-12-06 11:18:00,CL-05,template,0,0,0.0,pass,,waiting for approval: Buyer
+2026-12-06 11:18:00,CL-06,template,0,0,0.0,pass,,waiting for approval: Buyer
+2026-12-06 11:58:42,CL-02,template,468,203,4.6,pass,LLM draft rejected: position price missing,waiting for approval: Procurement director

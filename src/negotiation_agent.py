@@ -175,6 +175,24 @@ def queue_for_approval(f, writer):
     return keep
 
 
+def set_decision(claim_id, decision):
+    """Step 5 from the buyer page: record Y (approve) or N (reject). The agent itself never sets this."""
+    q = pd.read_csv(APPROVALS, dtype=str, keep_default_na=False)
+    q.loc[q.claim_id == claim_id, "decision"] = decision
+    q.to_csv(APPROVALS, index=False)
+    log({"run_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"), "claim_id": claim_id, "writer": "-",
+         "tokens_in": 0, "tokens_out": 0, "seconds": 0, "check": "-", "note": "decision set on buyer page",
+         "status": {"Y": "approved", "N": "rejected"}[decision]})
+
+
+def get_decision(claim_id):
+    if not APPROVALS.exists():
+        return ""
+    q = pd.read_csv(APPROVALS, dtype=str, keep_default_na=False)
+    d = q.loc[q.claim_id == claim_id, "decision"]
+    return d.iloc[0].upper() if len(d) else ""
+
+
 def log(entry):
     df = pd.DataFrame([entry])
     df.to_csv(LOG_FILE, mode="a", header=not LOG_FILE.exists(), index=False)

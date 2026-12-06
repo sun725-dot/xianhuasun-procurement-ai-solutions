@@ -4,6 +4,13 @@ A procurement-analytics pipeline built with Python and PostgreSQL on a synthetic
 
 Every step is tested against an answer key, because the data is synthetic and the planted issues are known.
 
+## Review it in 2 minutes, no install needed
+
+1. **Results and validation:** the table below, and the [Validation](#validation) section.
+2. **AI agent output:** open [`output/negotiation/CL-02_brief.md`](output/negotiation/CL-02_brief.md) (negotiation brief) and [`output/negotiation/CL-02_email.md`](output/negotiation/CL-02_email.md) (reply draft), written by the agent for one supplier price claim.
+3. **Buyer page:** screenshots of the [Contract Q&A](docs/contract_qa_app.png) and [Negotiation agent](docs/negotiation_agent_app.png) tabs.
+4. **Result files:** [`output/contract_findings.csv`](output/contract_findings.csv) (invoices paid above contract) and [`output/claim_check.csv`](output/claim_check.csv) (verdicts on supplier price claims).
+
 | Result | Value |
 |---|---|
 | Source files → rows loaded | 18 files → 2,704 rows |
@@ -97,7 +104,7 @@ python -m src.contract_qa "How many days notice to stop the Pacific Resin contra
 # at least 120 days before the end date. [C-103 §10 Validity, renewal and notice]
 ```
 
-Buyers use it in the browser, not the terminal: `python -m streamlit run app_contract_qa.py` opens a page with example questions, the cited answer and the clauses behind it.
+Buyers use it in the browser, not the terminal: `python -m streamlit run app_contract_qa.py` opens a page with two tabs. **Contract Q&A** shows example questions, the cited answer and the clauses behind it. **Negotiation agent** lets the buyer pick a supplier claim, run the agent, read the brief and reply draft, and approve or reject it (Module 7).
 
 ![Contract Q&A page](docs/contract_qa_app.png)
 
@@ -128,7 +135,7 @@ The packaging tender (FIBC + pallets, 7 bids) is made comparable first: MYR and 
 | Same, without the 70% rule | 1,247,826 | the rule costs 2,193 |
 | If the cheapest new bidder passes qualification | 1,179,790 | a further −70,229 |
 
-**Negotiation prep agent (Module 7).** The agent drafts; a person decides and sends. Code collects the facts from Modules 3–6 (position price, volume, contract clauses quoted word for word, open overcharges by the same supplier, qualified alternatives). A writer turns them into a negotiation brief and a reply email: a template, or a local LLM through Ollama (llama3.2; free, and no contract data leaves the machine). A check rejects any draft that misses the position price or the contract number, or contains a number that is not in the facts; a rejected LLM draft falls back to the template. Each draft waits in `review/agent_approvals.csv` for the right approver, by money at stake: buyer below €50k a year, category manager up to €250k, procurement director above. Nothing is sent automatically. Every run is logged with writer, tokens, seconds and check result.
+**Negotiation prep agent (Module 7).** The agent drafts; a person decides and sends. Code collects the facts from Modules 3–6 (position price, volume, contract clauses quoted word for word, open overcharges by the same supplier, qualified alternatives). A writer turns them into a negotiation brief and a reply email: a template, or a local LLM through Ollama (llama3.2; free, and no contract data leaves the machine). A check rejects any draft that misses the position price or the contract number, or contains a number that is not in the facts; a rejected LLM draft falls back to the template. Each draft waits in `review/agent_approvals.csv` for the right approver, by money at stake: buyer below €50k a year, category manager up to €250k, procurement director above. On the buyer page the approver clicks Approve or Reject; nothing is sent automatically. Every run is logged with writer, tokens, seconds and check result.
 
 ```bash
 python -m src.negotiation_agent CL-02     # Selatan: counter at the formula price 5,585 MYR/t; asks for a credit note for €12,315 overcharged
