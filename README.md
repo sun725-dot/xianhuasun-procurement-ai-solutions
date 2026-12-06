@@ -2,7 +2,7 @@
 
 A procurement-analytics pipeline built with Python and PostgreSQL on a synthetic chemical company, "Kemora Chemicals" (Malaysia and Thailand, three ERP systems). It turns messy purchase data into a trusted spend cube, then checks every invoice against its contract.
 
-Every step is tested against an answer key, because the data is synthetic and the planted issues are known.
+Every step has a check. Where issues were planted in the synthetic data, the check is an answer key.
 
 ## Review it in 2 minutes, no install needed
 
@@ -13,16 +13,16 @@ Every step is tested against an answer key, because the data is synthetic and th
 
 | Result | Value |
 |---|---|
-| Source files → rows loaded | 18 files → 2,704 rows |
+| Source files → rows loaded | 16 files (17 sheets) → 2,717 rows |
 | Staging reconciliation | 1,540 lines = 1,510 clean + 5 quarantined + 25 duplicates removed |
 | Supplier matching | 33 vendor records → 15 real suppliers, 33/33 correct |
 | Spend cube | 1,510 lines, €35,964,388, equal to clean staging |
 | Contract monitoring | €68,810 paid above contract; 70/70 planted issues found, 0 false alarms |
 | Price outlook | 4 market indices forecast 6 months ahead; models must beat the naive forecast in a rolling backtest |
-| Price-claim defence | 6 supplier claims checked; €1.18m per year of unsupported increases pushed back; 6/6 verdicts match |
+| Price-claim defence | 6 supplier claims checked; €1.18m per year of increases not supported by contract or market (rejected, countered, or on hold until evidence); 6/6 verdicts match |
 | Contract Q&A (RAG) | 12 contracts, 144 sections; right clause for 16 of 18 test questions, with a citation |
 | Supplier base | 9 categories above €100k: 4 to tender, 4 single-source risks, 1 dual-source chance |
-| Packaging tender + award optimiser | €117,842 per year saved (8.6%) with a 70% supply-security cap; checked by brute force |
+| Packaging tender + award optimiser | €117,842 per year estimated saving (8.6%) with a 70% supply-security cap; checked by brute force |
 | Negotiation prep agent | Brief + reply draft for each of the 6 claims; every draft checked for invented numbers; approval tier by € at stake |
 
 ## Architecture
@@ -34,7 +34,7 @@ data/ (CSV, Excel)  →  raw  →  stg  →  core  →  mart  →  output/*.csv 
 
 | Layer | Contents | Built by |
 |---|---|---|
-| `raw` | Exact text copies of the 18 files, with source file, sheet, row number and load time | `src/load_raw.py` |
+| `raw` | Exact text copies of the 16 source files, with source file, sheet, row number and load time | `src/load_raw.py` |
 | `stg` | One shape for three ERPs: dates, numbers, units, MYR/THB → EUR | `sql/1_stg/` |
 | `dq` | Data-quality issues (remove, quarantine, info) and the load log | `sql/1_stg/05_dq_issues.sql` |
 | `core` | Suppliers, materials, contracts, allowed contract prices, fact table | `src/match_suppliers.py`, `sql/2_core/` |
